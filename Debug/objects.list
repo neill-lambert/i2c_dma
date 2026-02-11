@@ -1,0 +1,6 @@
+"./Src/debug.o"
+"./Src/main.o"
+"./Src/syscalls.o"
+"./Src/sysmem.o"
+"./Src/wire.o"
+"./Startup/startup_stm32f429zitx.o"

@@ -1,0 +1,6 @@
+../Src/main.c:40:5:bcd_to_decimal	1
+../Src/main.c:48:5:main	5
+../Src/main.c:89:5:read_finish	1
+../Src/main.c:94:6:reset_finish	1
+../Src/main.c:99:6:DMA1_Stream5_IRQHandler	4
+../Src/main.c:122:6:DMA1_Stream6_IRQHandler	4

@@ -1,0 +1,8 @@
+../Inc/core_cm4.h:1688:22:__NVIC_EnableIRQ	2
+../Src/wire.c:21:6:i2c1_init	1
+../Src/wire.c:42:7:i2c_rx_dma_init	2
+../Src/wire.c:57:8:i2c_tx_dma_init	2
+../Src/wire.c:74:13:DMA_Transmit	3
+../Src/wire.c:108:13:DMA_Receive	3
+../Src/wire.c:144:6:I2C_Read	9
+../Src/wire.c:237:6:I2C_write	4
